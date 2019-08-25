@@ -9,11 +9,9 @@
 _**Build steps used:**_
 
 `git clone -b master_darwin-embedded-ATV https://github.com/fuzzard/xbmc kodi`
-`-----`
 `cd /kodi/tools/depends`
 `./bootstrap`
 `./configure --host=arm-apple-darwin --with-platform=tvos`
-`-----`
 `make -j$(getconf _NPROCESSORS_ONLN)`
 `-----`
 `cd $HOME/kodi`
